@@ -1,0 +1,169 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+ul,ol{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: inherit
+}
+
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.container{
+    max-width: 1196px;
+    margin: auto;
+}
+
+body{
+    font-family: "Epilogue", sans-serif;
+}
+p{
+    font-size: 17px;
+    font-weight: 400;
+}
+.btn{
+    background-color: #2d2d2d;
+    color: white;
+    padding: 24px 64px;
+    display: inline-block;
+}
+/*header starts*/
+header{
+    padding: 24px;
+}
+header .row{
+    justify-content: space-between;
+}
+
+header ul{
+    gap: 24px;
+    color: #2d2d2d;
+}
+/*header ends*/
+
+/*Banner starts*/
+#banner{
+    padding: 42px 0;
+}
+#banner .banner-cnt{
+    width: 60%;
+}
+#banner .banner-img{
+    width: 40%;
+}
+#banner .row{
+    align-items: center;
+}
+#banner h4{
+    font-size: 20px;
+    font-weight: 600;
+}
+#banner h1{
+    font-size: 64px;
+    font-weight: 600;
+    margin: 24px 0;
+}
+#banner p{
+    margin-bottom: 48px;
+    line-height: 27px;
+}
+/*Banner ends*/
+
+/*collab starts*/
+#collab{
+    padding: 58px 0;
+}
+#collab .row{
+    width: 1280;
+}
+#collab ul{
+    align-items: center;
+    gap: 181px;
+}
+/*collab ends*/
+
+/*product secton starts*/
+#product-secton {
+    padding: 42px 24px;
+}
+#product-secton .product-card{
+    width: 395px;
+    height: 430px;
+}
+#product-secton .row{
+    width: 1280px;
+    text-align: center;
+    gap: 24px;
+}
+
+#product-secton .product-img{
+    padding: 64px 93.33px 42px;
+}
+#product-secton .product-details{
+    width: 380px;
+    pad: 0 42px 64px;
+}
+/*product secton Ends*/
+
+/*project secton starts*/
+#project{
+        padding: 42px 24px;
+
+}
+#project h2{
+    text-align: center;
+    padding: 24px 544.5px;
+}
+#project h4{
+    font-size: 27px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+#project .row{
+    gap: 24px;
+}
+#project .project-card{
+    width: 380px;
+    height: 419px;
+}
+#project .project-details{
+    width: 380px;
+    padding: 0px 0px 64px;
+}
+/*project secton Ends*/
+
+/*testimonial secton Ends*/
+#testimonial{
+    padding: 42px 24px;
+    align-items: center;
+}
+#testimonial h2{
+    text-align: center;
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 42px;
+}
+#testimonial .row{
+    gap: 24px;
+}
+#testimonial .testimonial-card{
+    width: calc(33.33% - 24px);
+    background-color: #F3F3F3;
+    padding: 42px;
+}
+#testimonial .testimonial-p{
+    padding: 42px 42px 0px 42px;
+
+}
+#testimonial .testimonial-img{
+    padding: 68px 42px 42px 42px;
+}
